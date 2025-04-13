@@ -48,10 +48,12 @@
    - **Node.js and npm**: Required for the frontend (install via `sudo apt install nodejs npm` on Ubuntu).
    - **Python 3.8+ and pip**: Necessary for the backend (install via `sudo apt install python3-pip`).
    - **Git**: For cloning the repository (`sudo apt install git`).
-   - **Tesseract OCR**: Install on Ubuntu with `sudo apt update` followed by `sudo apt install tesseract- 
-                        ocr libtesseract-dev`. Verify with `tesseract --version`. For additional languages 
-                        (e.g., Hindi), use `sudo apt install tesseract-ocr-hin` (replace with appropriate 
-                        language code).
+   - **Tesseract OCR**: 
+     - Install on Ubuntu with `sudo apt update` followed by `sudo apt install tesseract-ocr libtesseract- 
+       dev`. 
+     - Verify with `tesseract --version`. 
+     - For additional languages(e.g., Hindi), use `sudo apt install tesseract-ocr-hin` (replace with 
+       appropriate language code).
 * ### Installation Steps:
    1. **Clone the repository**: `git clone https://github.com/your-username/ocr-reader.git` and `cd ocr- 
                                   reader`.
@@ -100,6 +102,6 @@
    - **LinkedIn**: https://www.linkedin.com/in/deoansh-deo-b04569224
 
 7. ## Acknowledgments
-   This project benefits from the open-source community, particularly libraries like React, Flask, 
-   Transformers, and Tailwind CSS. It was inspired by the demand for efficient, multilingual document 
+   This project benefits from the open-source community, particularly libraries like `React`, `Flask`, 
+   `Transformers`, and `Tailwind CSS`. It was inspired by the demand for efficient, multilingual document 
    processing solutions.
