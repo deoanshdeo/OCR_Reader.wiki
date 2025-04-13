@@ -68,11 +68,11 @@
    To maximize the utility of the OCR Reader & Translator:
 
    1. Launch the app at http://localhost:3000/.
-   2. Input text manually, upload an image or PDF, or paste an image (Ctrl+V or drag-and-drop).
-   3. Select “OCR Extract” to extract text or “Translate” to convert to another language.
-   4. Choose source and target languages (e.g., auto-detect to English) if translating.
-   5. Click “Process” to view results in a popup; use the “Copy” button to save output.
-   6. Clear the form with the “Clear” button to start anew.
+   2. Input text manually, upload an image or **PDF**, or paste an image (`Ctrl+V` or `drag-and-drop`).
+   3. Select **OCR Extract** to extract text or **Translate** to convert to another language.
+   4. Choose `source` and `target` languages (e.g., auto-detect to English) if translating.
+   5. Click **Process** to view results in a popup; use the **Copy** button to save output.
+   6. Clear the form with the **Clear** button to start a new.
 
 4. ## Frequently Asked Questions
    * **Q**: **Why is OCR not detecting text?** 
