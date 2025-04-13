@@ -5,6 +5,7 @@
 Thank you for visiting the Wiki for the **OCR Reader & Translator**, a sophisticated full-stack application developed to extract text from images and PDFs using `Optical Character Recognition` (OCR), detect code snippets, and provide `multilingual` translation. This project integrates a robust `Flask-based` backend with an intuitive `React-based` frontend, demonstrating advanced software engineering principles. As a subcomponent of the broader initiative at [PROJECT](https://github.com/deoanshdeo/Project-starts), this tool integrates the Full-Stack with Machine Learning to produce a workable application. This Wiki serves as a comprehensive resource for users, contributors, and potential collaborators, offering detailed documentation, usage guides.
 
 1. ## Project Overview and Technical Architecture
+
 The OCR Reader & Translator is designed to address real-world challenges in document digitization and multilingual processing. The backend leverages state-of-the-art libraries—pytesseract, EasyOCR, and Transformers (TrOCR and M2M100)—to deliver high-accuracy text extraction and translation. The frontend provides a modern, responsive interface with features like theme switching and drag-and-drop functionality, built using Tailwind CSS and React.
 
 Backend Components:
